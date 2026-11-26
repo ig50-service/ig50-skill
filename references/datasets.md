@@ -1,4 +1,4 @@
-# IG50 数据集目录（共 515 个）
+# IG50 数据集目录（共 553 个）
 
 > 本地路径相对数据根目录（以配置文件 `ig50_user_config.properties` 的 `server.data.dir` 为准，
 > 未指定时用缺省值：Windows `C:\ig50-data`，Linux `/ig50-data`）；`{股票代码}` 等占位符替换为实际代码（如 000001）。
@@ -6,14 +6,15 @@
 > 备选：按 `/` 拆分锚点，直接访问官网数据集说明页 `https://ig50.com/{page_key}.html?maodian={maodian}`，
 > 或在 https://ig50.com/search.html 按数据集名称检索直达。
 
-## 沪深京A股（142 个数据集）
+## 沪深京A股（143 个数据集）
 
 > 实时行情(3秒)、L2核心指标、逐笔交易、历史K线、F10全档案
 
 | 数据集 | 本地路径 | 更新频率 | 文档锚点 |
 |---|---|---|---|
-| 沪深京A股列表 | `base/gplist` | 每天16点更新。 | index_gplist/gupiao-gplbjk-title |
-| 新股日历 | `all/xgrl` | 每天16点更新。 | index_gplist/gupiao-xgrl-title |
+| 沪深京A股列表 | `base/gplist` | 每天23点更新。 | index_gplist/gupiao-gplbjk-title |
+| 新股日历 | `all/xgrl` | 每天23点更新。 | index_gplist/gupiao-xgrl-title |
+| 停复牌信息 | `all/tfp` | 每天23点更新。 | index_gplist/gupiao-tfp-title |
 | 指数、行业、概念树 | `base/it` | 每周六凌晨3点更新。 | index_gplist/index_tree_1 |
 | 根据指数、行业、概念找股票 | `time/indextree/{指数、行业、概念代码}` | 每周六凌晨3点更新。 | index_gplist/index_tree_2 |
 | 根据股票找指数、行业、概念 | `time/iii/{股票代码}` | 每周六凌晨3点更新。 | index_gplist/index_tree_3 |
@@ -155,7 +156,7 @@
 | 最新K线 | `time/real/time/{指数代码（包含sh/sz前缀，如：sh000001）}/{分时级别}` | 分钟级别盘中每5分钟更新，日线及以上级别盘后15:35更新。 | index_zsxg/shsz-zxfsjy-title |
 | 历史K线（数据范围：短分时两年，日线及以上所有） | `time/history/trade/{指数代码（包含sh/sz前缀，如：sh000001）}/{分时级别}` | 分钟级别盘中每5分钟更新，日线及以上级别盘后15:35更新。 | index_zsxg/shsz-lsfsjy-title |
 
-## 沪深数据中心（214 个数据集）
+## 沪深数据中心（251 个数据集）
 
 > 龙虎榜、南北向资金、市场异动、财务五维分析、机构持股
 
@@ -296,6 +297,43 @@
 | Hibor人民币（3月） | `time/hongguan/hibor/cnh3m` | 每天21:00。 | sjzx_hongguan-chajie/hongguan-hibor-cnh3m-title |
 | Hibor人民币（6月） | `time/hongguan/hibor/cnh6m` | 每天21:00。 | sjzx_hongguan-chajie/hongguan-hibor-cnh6m-title |
 | Hibor人民币（1年） | `time/hongguan/hibor/cnh1y` | 每天21:00。 | sjzx_hongguan-chajie/hongguan-hibor-cnh1y-title |
+| 社会融资规模增量统计 | `time/swsj/shrzgm` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-shrzgm-title |
+| 月度社会消费品零售总额 | `time/swsj/yls` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-yls-title |
+| 城镇社会消费品零售总额 | `time/swsj/czls` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-czls-title |
+| 乡村社会消费品零售总额 | `time/swsj/xcls` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-xcls-title |
+| 餐饮收入 | `time/swsj/cysr` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-cysr-title |
+| 限上单位餐饮收入 | `time/swsj/xscy` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-xscy-title |
+| 商品零售 | `time/swsj/spls` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-spls-title |
+| 限上单位商品零售类值 | `time/swsj/xslz` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-xslz-title |
+| 限上单位消费品零售额 | `time/swsj/xsls` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-xsls-title |
+| 服务业生产指数（当月同比增速） | `time/swsj/fwyzzs` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-fwyzzs-title |
+| 月度居民消费价格指数 | `time/swsj/ydcpi` | 每天20:00更新。 | sjzx_swsj-gnmy/swsj-ydcpi-title |
+| 货物进出口月度统计 | `time/swsj/hwyd` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-hwyd-title |
+| 货物进出口年度统计 | `time/swsj/hwnd` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-hwnd-title |
+| 货物进出口分贸易方式统计 | `time/swsj/hwmyfs` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-hwmyfs-title |
+| 货物进出口分企业性质统计 | `time/swsj/hwqyxz` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-hwqyxz-title |
+| 货物进出口分国别（地区）统计 | `time/swsj/hwgb` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-hwgb-title |
+| 进出口商品构成 | `time/swsj/hwspgc` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-hwspgc-title |
+| 历年中国服务进出口统计 | `time/swsj/fwln` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-fwln-title |
+| 中国服务进出口月度统计 | `time/swsj/fwyd` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-fwyd-title |
+| 中国服务贸易分类年度统计 | `time/swsj/flnd` | 每天20:00更新。 | sjzx_swsj-hwmy/swsj-flnd-title |
+| 吸收外商直接投资月报 | `time/swsj/xswz` | 每天20:00更新。 | sjzx_swsj-wzhz/swsj-xswz-title |
+| 外商投资企业进出口统计 | `time/swsj/wsjk` | 每天20:00更新。 | sjzx_swsj-wzhz/swsj-wsjk-title |
+| 外商投资企业进出口分省市统计 | `time/swsj/wsfs` | 每天20:00更新。 | sjzx_swsj-wzhz/swsj-wsfs-title |
+| 非金融类对外直接投资统计 | `time/swsj/dwtz` | 每天20:00更新。 | sjzx_swsj-wzhz/swsj-dwtz-title |
+| 对外劳务合作统计 | `time/swsj/lwhz` | 每天20:00更新。 | sjzx_swsj-wzhz/swsj-lwhz-title |
+| 对外承包工程统计 | `time/swsj/cbgc` | 每天20:00更新。 | sjzx_swsj-wzhz/swsj-cbgc-title |
+| 分国别宏观指标表 | `time/swsj/gbzb` | 每天20:00更新。 | sjzx_swsj-wzhz/swsj-gbzb-title |
+| 国内生产总值(GDP) | `time/swsj/gdp` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-gdp-title |
+| 社会消费品零售总额(TRS) | `time/swsj/trs` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-trs-title |
+| 全国企业商品价格指数(CGPI) | `time/swsj/cgpi` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-cgpi-title |
+| 居民消费价格指数(CPI) | `time/swsj/cpi` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-cpi-title |
+| 工业生产者出厂价格指数 | `time/swsj/ppi` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-ppi-title |
+| 采购经理人指数(PMI) | `time/swsj/pmi` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-pmi-title |
+| 货币供应量 | `time/swsj/coin` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-coin-title |
+| 国家外汇储备 | `time/swsj/formoney` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-formoney-title |
+| 银行业景气指数 | `time/swsj/jqzs` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-jqzs-title |
+| 银行家宏观经济热度 | `time/swsj/hgjjrd` | 每天20:00更新。 | sjzx_swsj-zhtj/swsj-hgjjrd-title |
 | 农副指数 | `time/hongguan/hyzs/nfzs` | 每天21:00。 | sjzx_hyzs-dzsp/hyzs-nfzs-title |
 | 菜篮子产品批发价格指数 | `time/hongguan/hyzs/clz` | 每天21:00。 | sjzx_hyzs-dzsp/hyzs-clz-title |
 | 农产品批发价格总指数 | `time/hongguan/hyzs/ncp` | 每天21:00。 | sjzx_hyzs-dzsp/hyzs-ncp-title |
@@ -508,25 +546,25 @@
 | 数据集 | 本地路径 | 更新频率 | 文档锚点 |
 |---|---|---|---|
 | 美股列表 | `base/gpus` | 美东时间每天0点。 | indexUs_us-gplist/us-gplist-title |
-| 证券资料 | `time/us/f10/secinfo/{股票代码}` | 每天美东时间18:00。 | indexUs_us_profile/us_profile-secinfo-title |
-| 公司资料 | `time/us/f10/orgprofile/{股票代码}` | 每天美东时间18:00。 | indexUs_us_profile/us_profile-orgprofile-title |
-| 主营构成 | `time/us/f10/maincompose/{股票代码}` | 每天美东时间18:00。 | indexUs_us_profile/us_profile-maincompose-title |
-| 高管研究 | `time/us/f10/executive/{股票代码}` | 每天美东时间18:00。 | indexUs_us_profile/us_profile-executive-title |
-| 卖空明细 | `time/us/f10/short/{股票代码}` | 每天美东时间18:00。 | indexUs_us_profile/us_profile-short-title |
-| 机构评级 | `time/us/f10/rating/{股票代码}` | 每天美东时间18:00。 | indexUs_us_profile/us_profile-rating-title |
-| 主要指标 | `time/us/f10/finmainindex/{股票代码}` | 每天美东时间18:00。 | indexUs_us_finance/us_finance-mainindex-title |
-| 资产负债表 | `time/us/f10/balance/{股票代码}` | 每天美东时间18:00。 | indexUs_us_finance/us_finance-balance-title |
-| 综合损益表 | `time/us/f10/income/{股票代码}` | 每天美东时间18:00。 | indexUs_us_finance/us_finance-income-title |
-| 现金流量表 | `time/us/f10/cashflow/{股票代码}` | 每天美东时间18:00。 | indexUs_us_finance/us_finance-cashflow-title |
-| 股本变动 | `time/us/f10/equitychange/{股票代码}` | 每天美东时间18:00。 | indexUs_us_equity/us_equity-equitychange-title |
-| 拆股并股 | `time/us/f10/stocksplit/{股票代码}` | 每天美东时间18:00。 | indexUs_us_equity/us_equity-stocksplit-title |
-| 董事及股东权益 | `time/us/f10/holder/{股票代码}` | 每天美东时间18:00。 | indexUs_us_equity/us_equity-holder-title |
-| 机构持股 | `time/us/f10/orghold/{股票代码}` | 每天美东时间18:00。 | indexUs_us_equity/us_equity-orghold-title |
-| 基金持股 | `time/us/f10/fundhold/{股票代码}` | 每天美东时间18:00。 | indexUs_us_equity/us_equity-fundhold-title |
-| 高管持股 | `time/us/f10/leaderhold/{股票代码}` | 每天美东时间18:00。 | indexUs_us_equity/us_equity-leaderhold-title |
-| 机构明细 | `time/us/f10/orgdetail/{股票代码}` | 每天美东时间18:00。 | indexUs_us_equity/us_equity-orgdetail-title |
-| 大事提醒 | `time/us/f10/gsds/{股票代码}` | 每天美东时间18:00。 | indexUs_us_events/us_events-gsds-title |
-| 分红派息 | `time/us/f10/dividend/{股票代码}` | 每天美东时间18:00。 | indexUs_us_events/us_events-dividend-title |
+| 证券资料 | `time/us/f10/secinfo/{股票代码}` | 每天美东时间18:00。 | indexUs_us-profile/us-profile-secinfo-title |
+| 公司资料 | `time/us/f10/orgprofile/{股票代码}` | 每天美东时间18:00。 | indexUs_us-profile/us-profile-orgprofile-title |
+| 主营构成 | `time/us/f10/maincompose/{股票代码}` | 每天美东时间18:00。 | indexUs_us-profile/us-profile-maincompose-title |
+| 高管研究 | `time/us/f10/executive/{股票代码}` | 每天美东时间18:00。 | indexUs_us-profile/us-profile-executive-title |
+| 卖空明细 | `time/us/f10/short/{股票代码}` | 每天美东时间18:00。 | indexUs_us-profile/us-profile-short-title |
+| 机构评级 | `time/us/f10/rating/{股票代码}` | 每天美东时间18:00。 | indexUs_us-profile/us-profile-rating-title |
+| 主要指标 | `time/us/f10/finmainindex/{股票代码}` | 每天美东时间18:00。 | indexUs_us-finance/us-finance-mainindex-title |
+| 资产负债表 | `time/us/f10/balance/{股票代码}` | 每天美东时间18:00。 | indexUs_us-finance/us-finance-balance-title |
+| 综合损益表 | `time/us/f10/income/{股票代码}` | 每天美东时间18:00。 | indexUs_us-finance/us-finance-income-title |
+| 现金流量表 | `time/us/f10/cashflow/{股票代码}` | 每天美东时间18:00。 | indexUs_us-finance/us-finance-cashflow-title |
+| 股本变动 | `time/us/f10/equitychange/{股票代码}` | 每天美东时间18:00。 | indexUs_us-equity/us-equity-equitychange-title |
+| 拆股并股 | `time/us/f10/stocksplit/{股票代码}` | 每天美东时间18:00。 | indexUs_us-equity/us-equity-stocksplit-title |
+| 董事及股东权益 | `time/us/f10/holder/{股票代码}` | 每天美东时间18:00。 | indexUs_us-equity/us-equity-holder-title |
+| 机构持股 | `time/us/f10/orghold/{股票代码}` | 每天美东时间18:00。 | indexUs_us-equity/us-equity-orghold-title |
+| 基金持股 | `time/us/f10/fundhold/{股票代码}` | 每天美东时间18:00。 | indexUs_us-equity/us-equity-fundhold-title |
+| 高管持股 | `time/us/f10/leaderhold/{股票代码}` | 每天美东时间18:00。 | indexUs_us-equity/us-equity-leaderhold-title |
+| 机构明细 | `time/us/f10/orgdetail/{股票代码}` | 每天美东时间18:00。 | indexUs_us-equity/us-equity-orgdetail-title |
+| 大事提醒 | `time/us/f10/gsds/{股票代码}` | 每天美东时间18:00。 | indexUs_us-events/us-events-gsds-title |
+| 分红派息 | `time/us/f10/dividend/{股票代码}` | 每天美东时间18:00。 | indexUs_us-events/us-events-dividend-title |
 | 实时行情数据（3秒落盘） | `time/us/real/us_{代码}` | 交易时间段（美东时间）每10秒。 | indexUs_us-realtime/us-rt-trace-title |
 | 当天分时成交明细 | `time/us/real/time/trace/onebyone/us_{代码}` | 交易时间段每2分钟。 | indexUs_us-realtime/us-rt-trace-onebyone-title |
 | 当天分钟分时成交 | `time/us/real/time/trace/timedeal/us_{代码}` | 交易时间段每2分钟。 | indexUs_us-realtime/us-rt-trace-timedeal-title |
